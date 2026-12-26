@@ -1,0 +1,8 @@
+"vsem_setup"
+{
+ "material" "overviews/vsem_setup"
+ "pos_x" "-1024"
+ "pos_y" "1240"
+ "scale" "2.0"
+ "rotate" "0"
+}

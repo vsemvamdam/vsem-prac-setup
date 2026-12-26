@@ -1,0 +1,9 @@
+* text=auto
+/source/** -text
+/game/** -text
+*.py text eol=lf
+*.md text eol=lf
+*.jpg binary
+*.psd binary
+*.tga binary
+*.png binary

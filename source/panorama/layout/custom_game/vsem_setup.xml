@@ -1,0 +1,17 @@
+<root><styles><include src="file://{resources}/styles/custom_game/vsem_setup.css"/></styles><Panel class="Root">
+<Panel class="Bar Hidden" id="Bar" hittest="false"><Label class="BarTop" text="{s:line}"/><Label class="BarSub" text="{s:sub}"/></Panel>
+<Panel class="Menu Hidden" id="Menu">
+<Panel class="Head"><Label class="Brand" text="VSEM  /  PRAC"/><Label class="Title" text="SETUP"/><Button class="Lang" id="Lang"><Label text="{s:lang}"/></Button><Button class="Close" id="Close"><Label text="×"/></Button></Panel>
+<Panel class="Row"><Button class="Profile" id="A"><Label text="A"/></Button><Button class="Profile" id="B"><Label text="B"/></Button><Label class="Status" text="{s:slot}"/><Button class="Copy" id="Copy"><Label text="{s:copy}"/></Button></Panel>
+<Panel class="Row"><Button class="Tab" id="Cross"><Label text="{s:t0}"/></Button><Button class="Tab" id="Hands"><Label text="{s:t1}"/></Button><Button class="Tab" id="Radar"><Label text="{s:t2}"/></Button></Panel>
+<Panel class="Row"><Button class="Preset" id="P1"><Label text="{s:p0}"/></Button><Button class="Preset" id="P2"><Label text="{s:p1}"/></Button><Button class="Preset" id="P3"><Label text="{s:p2}"/></Button></Panel>
+<Panel id="R0" class="Control"><Label class="Field" text="{s:n0}"/><Button class="Step" id="L0"><Label text="−"/></Button><Label class="Value" text="{s:v0}"/><Button class="Step" id="H0"><Label text="+"/></Button></Panel>
+<Panel id="R1" class="Control"><Label class="Field" text="{s:n1}"/><Button class="Step" id="L1"><Label text="−"/></Button><Label class="Value" text="{s:v1}"/><Button class="Step" id="H1"><Label text="+"/></Button></Panel>
+<Panel id="R2" class="Control"><Label class="Field" text="{s:n2}"/><Button class="Step" id="L2"><Label text="−"/></Button><Label class="Value" text="{s:v2}"/><Button class="Step" id="H2"><Label text="+"/></Button></Panel>
+<Panel id="R3" class="Control"><Label class="Field" text="{s:n3}"/><Button class="Step" id="L3"><Label text="−"/></Button><Label class="Value" text="{s:v3}"/><Button class="Step" id="H3"><Label text="+"/></Button></Panel>
+<Panel id="R4" class="Control"><Label class="Field" text="{s:n4}"/><Button class="Step" id="L4"><Label text="−"/></Button><Label class="Value" text="{s:v4}"/><Button class="Step" id="H4"><Label text="+"/></Button></Panel>
+<Panel id="R5" class="Control"><Label class="Field" text="{s:n5}"/><Button class="Step" id="L5"><Label text="−"/></Button><Label class="Value" text="{s:v5}"/><Button class="Step" id="H5"><Label text="+"/></Button></Panel>
+<Panel class="Row"><Label class="Gear" text="{s:gun}"/><Button class="Gun" id="AK"><Label text="AK-47"/></Button><Button class="Gun" id="M4"><Label text="M4A1-S"/></Button><Button class="Gun" id="USP"><Label text="USP-S"/></Button></Panel>
+<Panel class="Row"><Label class="Result" text="{s:result}"/></Panel>
+<Panel class="Row"><Button class="Run" id="Run"><Label text="{s:run}"/></Button><Button class="Free" id="Test"><Label text="{s:free}"/></Button></Panel>
+<Label class="Note" text="{s:notice}"/></Panel></Panel></root>

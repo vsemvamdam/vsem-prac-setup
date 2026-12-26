@@ -1,0 +1,6 @@
+Layer0
+{
+ shader "csgo_unlitgeneric.vfx"
+ TextureColor "materials/vsem_setup/rail.tga"
+ g_vColorTint "[1 1 1 0]"
+}

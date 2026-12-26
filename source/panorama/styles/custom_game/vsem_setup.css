@@ -1,0 +1,45 @@
+.Root { width:100%; height:100%; }
+.Hidden { visibility:collapse; }
+.Menu { vertical-align:bottom; margin-bottom:75px; margin-left:3%; width:574px; background-color:#0c1919fa; border:1px solid #507066; border-top:5px solid #c8f672; padding:19px 24px 17px 24px; flow-children:down; }
+Label { font-family:Stratum2; font-size:20px; color:#f1f4e5; vertical-align:center; font-weight:bold; }
+Button { vertical-align:center; background-color:#213633; height:42px; margin-right:5px; }
+Button Label { horizontal-align:center; vertical-align:center; }
+Button:hover { background-color:#436053; }
+.Head,.Row,.Control { width:100%; flow-children:right; vertical-align:center; }
+.Head { height:57px; margin-bottom:11px; }
+.Brand { color:#c6ef60; letter-spacing:1px; font-size:18px; width:154px; }
+.Title { width:255px; font-size:48px; }
+.Lang { width:62px; }
+.Close { width:42px; }
+.Close Label { font-size:27px; }
+.Row { margin-bottom:6px; }
+.Profile { width:47px; }
+.Status { width:282px; padding-left:13px; font-size:18px; color:#b7d1c8; }
+.Copy { width:134px; }
+.Copy Label { font-size:17px; }
+.Tab,.Preset { width:171px; height:45px; }
+.Tab { border-bottom:2px solid #647f73; }
+.Preset { background-color:#213a36; height:40px; }
+.Preset Label { font-size:18px; color:#86dfc3; }
+.Control { height:39px; background-color:#142623; margin-bottom:4px; }
+.Field { width:256px; font-size:20px; padding-left:15px; }
+.Value { width:142px; text-align:center; color:#ffc074; font-size:22px; }
+.Step { width:58px; height:35px; margin-right:2px; }
+.Step Label { color:#dbefd7; font-size:28px; }
+.Gear { width:168px; padding-left:14px; font-size:18px; color:#98bbb1; }
+.Gun { width:115px; height:38px; }
+.Selected { background-color:#c8f672; border-bottom:0px solid #c8f672; }
+.Selected Label { color:#0f211e; }
+.Selected:hover { background-color:#b3db66; }
+.Result { width:100%; padding:10px 12px; color:#d4ecdb; background-color:#091312; font-size:18px; }
+.Run,.Free { width:259px; height:52px; }
+.Run { background-color:#c8f672; }
+.Run Label { color:#112320; font-size:21px; }
+.Run:hover { background-color:#e3ff94; }
+.Note { color:#abc5ba; font-weight:normal; font-size:17px; width:100%; height:44px; }
+.Bar { horizontal-align:center; vertical-align:top; margin-top:118px; background-color:#0c1919ed; border-left:5px solid #c8f672; padding:10px 24px; flow-children:down; }
+.BarTop { horizontal-align:center; color:#c8f672; font-size:23px; }
+.BarSub { horizontal-align:center; font-size:17px; color:#e3ebe5; }
+
+
+.Control.Tall { height:60.5px; }
