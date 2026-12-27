@@ -1,36 +1,65 @@
 # VSEM PRAC · SETUP
 
-Сравните два прицела на одних и тех же 12 мишенях в CS2. На трёх участках тира меняется фон, а порядок целей остаётся одинаковым. В конце серии рядом с каждым профилем видны оружие, время и точность.
+[English](#english) · [20 параметров / 20 settings](#console) · [Проверки / Verification](docs/settings.md)
 
-[Играть через Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858592791) · [English](#english)
+Сравните прицел, положение оружия и радар на двенадцати мишенях в CS2. Порядок целей одинаковый для обеих серий. В конце видны оружие, время и точность.
 
-**Сохраните код прицела и запишите значения вида оружия, радара и интерфейса.** Карта меняет реальные настройки CS2. Они могут сохраниться после выхода. Профили A и B работают до конца сеанса и не восстанавливают исходные значения.
+**В этой локальной сборке доступны черновики A/B и стрельба с текущими настройками.** Запись параметров и автоматическое создание копии отключены во всех трёх режимах. Доступ к клиенту и сохранения ещё не проверены в игре. Версия 1.1.0 в [Мастерской](https://steamcommunity.com/sharedfiles/filedetails/?id=3858592791) отличается и может менять настройки сразу при выборе набора.
 
 ![Серия на 12 мишенях с указателем следующей цели](media/v26-setup-1.jpg)
 
-## Как сравнить настройки
+## До тренировки
 
-1. Подпишитесь на карту. В CS2 откройте **Играть → Карты из мастерской**, выберите SETUP и начните одиночную игру в пользовательском режиме. Вступите в любую команду.
-2. Нажмите **E** или отправьте `!setup` в чат. Выберите профиль **A**, один из наборов и оружие. Кнопками **−** и **+** можно подстроить прицел, положение оружия и радар.
-3. Нажмите **12 мишеней**, дождитесь старта и стреляйте по отмеченным квадратам, оставаясь на линии огня. Для свободной стрельбы выберите **Свободный тир**.
-4. Скопируйте A в B, выберите **B** и измените один параметр. Повторите серию с тем же оружием. Сравните время и точность. При изменении профиля его результат сбрасывается. При копировании сбрасывается результат получателя.
+1. Сохраните код прицела. Выполните [четыре запроса](#console) в консоли по одной строке и сохраните полный вывод **вне CS2**. Если игра не принимает цепочки, вводите по одному имени без числа. Сохраните также разрешение и соотношение сторон.
+2. В одиночной игре вступите в команду и откройте меню клавишей **E** или командой `!setup`. Выберите A, вкладку и набор. Подстройте значения кнопками **−** и **+**. Пустые вкладки при переключении A/B наследуют выбранные настройки. **Копия** заменяет второй черновик и сбрасывает его результат. Правка сбрасывает результат изменённого профиля.
+3. Выберите оружие. **Стрелять с текущими** запускает серию без применения черновика. После старта стреляйте по отмеченным целям с линии огня. Такой результат виден отдельно от A/B. **Свободный тир** отключает таймер. `!range` начинает новую серию, `!ru` и `!en` меняют язык во время стрельбы.
 
-Команда `!range` начинает новую серию. Команды `!ru` и `!en` меняют язык, не прерывая стрельбу. Надпись **Отправлено** означает, что карта передала команды игре. Проверить значения можно в настройках CS2.
+## Применение и возврат в проверенном режиме
+
+Эти действия требуют подтверждённого доступа к настройкам и хранилищу. Если подтверждение недоступно, используйте ручную сверку.
+
+1. Нажмите **Применить**. Просмотрите все заполненные вкладки и изменения на страницах сравнения. Настройки могут остаться после выхода. Первая операция требует **Создать копию и применить**. Отмена оставляет клиент без изменений. Недоступная группа в плане блокирует всю операцию.
+2. **Отправлено** означает ожидание ответа. Дождитесь **Проверено** и проверьте значения в консоли. Результат записывается в A или B только для проверенного профиля. Для сравнения измените второй черновик, подтвердите его отдельно и повторите серию с тем же оружием.
+3. **До выхода** откройте **Вернуть мои настройки** или `!restore`. Команда открывает сверку. Цель возврата — исходное число. Знак `=` означает совпадение, `?` — возможное выполнение, `×` — требуется ручная проверка. При конфликте `!` нажимайте **Пропуск**, чтобы выбрать **Оставить** или **Вернуть** для этого поля. Пропущенные конфликты остаются открытыми. Проверьте выбор и подтвердите возврат.
+4. При частичном результате повторно сравните остаток. **Отменить шаги** возвращает только проверенные шаги последнего прерванного применения к состоянию перед ним. **Оставить изменения** с отдельным подтверждением завершает цикл. Последняя копия доступна в **Исходных** до явного начала нового цикла с заменой копии.
+
+Закрытие панели, смерть, смена команды и конец серии не возвращают настройки. После сбоя выберите **Сравнить и вернуть**, **Оставить текущее** или **Позже**. Последний вариант сохраняет доступ к тиру и блокирует новое применение. Сверьте устройство, профиль и разрешение. Совпадение с целью не доказывает, кто менял настройку. При повреждённой копии или другом устройстве сверьтесь со своими записями.
+
+**Ручной возврат.** Снимите страницы **Исходные** по группам. Если видны только имена, нужны ваши записи до тренировки. В главном меню введите одно имя со своим исходным числом, затем запросите то же имя без числа. Например, `cl_crosshaircolor_a 173` подходит только при прежнем значении 173. Повторяйте по одному полю. Не вставляйте вывод консоли как команды, не сбрасывайте весь конфиг и не подставляйте заводские значения или A/B вместо утраченного оригинала.
 
 ## English
 
-Compare two crosshairs on the same twelve targets against sand, shade and steel. You can also adjust your viewmodel, radar and HUD.
+Compare your crosshair, viewmodel and radar on the same twelve targets. The range reports weapon, time and accuracy.
 
-**Save your crosshair code and note your current viewmodel, radar and HUD settings first.** Changes can persist after you leave CS2. Profiles A and B last for one session and cannot restore your previous settings.
+**This local build offers A/B drafts and shooting with current settings.** Client writes and automatic backups are disabled in all three modes pending in-game verification. The separate [Workshop release 1.1.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3858592791) can change settings as soon as you select a preset.
 
-1. [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3858592791). Open **Play → Workshop Maps**, choose SETUP, start a solo Custom match and join either team.
-2. Press **E** or type `!setup` in chat. Choose a preset for **A**, adjust it with **−** and **+**, then select the AK-47, M4A1-S or USP-S.
-3. Choose **12 Targets**. Wait for the timer and shoot the marked squares in order. Stay at the firing line. **Free Aim** lets you try a setup without a timer.
-4. Copy A to B, select **B**, change one setting and repeat with the same weapon. Compare the time and accuracy shown for both profiles. Editing a profile clears its score. Copying clears the destination score.
+### Before training
 
-Type `!range` to restart or `!en` and `!ru` to switch languages mid-run. **Sent** means the map issued the commands. Check the actual values in CS2 settings.
+1. Save your crosshair code. Run the [four queries](#console) one line at a time. Keep the full output, resolution and aspect ratio **outside CS2**. If chained queries fail, enter one name at a time without a value.
+2. Join either team in solo play. Press **E** or type `!setup`. Choose A, a tab and a preset. Adjust values with **−** and **+**. Switching A/B fills empty tabs from the previous draft. Editing clears that profile’s score. **Copy** replaces the other draft and clears its score.
+3. Pick a weapon. **Shoot with current settings** starts a separate, unassigned run. Stay at the firing line and shoot the marked targets in order. **Free aim** has no timer. Use `!range` to restart or `!ru` and `!en` to switch languages mid-run.
 
-![Profile A with the result of a 13-shot run](media/v26-setup-2.jpg)
+### Apply and restore in a verified mode
+
+These controls require confirmed client and storage access. Use the manual procedure if confirmation is unavailable.
+
+1. Select **Apply** and review changes across all populated tabs. Changes can persist after exit. Confirm **Back up and apply** or cancel. An unavailable group in the plan blocks the entire operation.
+2. **Sent** is awaiting readback. Wait for **Verified** and check the console. Only a verified profile can receive an A/B result. Change the other draft, apply it separately and repeat with the same weapon.
+3. **Before leaving**, choose **Restore my settings** or type `!restore` to compare. The target is the original. `=` means already equal, `?` means possibly executed and `×` requires manual review. For each conflict marked `!`, click **Skip** to cycle through **Keep** and **Restore**. Skipped conflicts remain open. Review your decisions and confirm.
+4. If partial, review the remaining keys again. **Undo steps** returns only verified steps of an interrupted apply to their previous values. **Keep changes** closes the cycle after a separate confirmation. **Originals** keeps the last backup available until you confirm its replacement.
+
+Closing the panel, death, team changes and the end of a run leave settings in place. After an interruption choose **Compare and restore**, **Keep current** or **Later**. Later keeps the range available and blocks new applies. Check the device, profile and resolution. A matching target cannot establish authorship. For a damaged save or a different device, compare your own records manually.
+
+**Manual recovery.** Capture each group under **Originals**. If only names appear, use your external records. In the main menu, enter one name with your own previous number, then query that name alone. Use `cl_crosshaircolor_a 173` only if your alpha was 173. Repeat one field at a time. Never execute pasted console output, reset the entire config or substitute defaults or drafts for a missing original.
+
+## Console
+
+```text
+cl_crosshairstyle; cl_crosshaircolor_a; cl_crosshaircolor_r; cl_crosshaircolor_g; cl_crosshaircolor_b
+cl_crosshair_length; cl_crosshair_gap; cl_crosshair_thickness; cl_crosshairdot; cl_crosshair_drawoutline
+viewmodel_fov; viewmodel_offset_x; viewmodel_offset_y; viewmodel_offset_z
+cl_radar_scale; cl_hud_radar_scale; cl_radar_always_centered; cl_radar_rotate; cl_hud_color; cl_radar_icon_scale_min
+```
 
 ## Локальный запуск / Local play
 
@@ -53,6 +82,11 @@ Windows · Python 3.11+ · Counter-Strike 2 Workshop Tools
 python build.py --sdk "D:/SteamLibrary/steamapps/common/Counter-Strike Global Offensive" --out out
 ```
 
-Укажите путь к установленной игре и новую папку для результата. Для локального запуска используйте `out` вместо `play`. В `source/maps` лежит сцена Hammer, в `source/scripts` — логика тира, в `source/panorama` — меню и радар. Настройки режима находятся в `game`. Для проверки логики без запуска игры выполните `node tests/range.mjs`.
+Укажите путь к установленной игре и новую папку для результата. Для локального запуска используйте `out` вместо `play`. В `source/maps` лежит сцена Hammer, в `source/scripts` — логика тира, в `source/panorama` — меню и радар. Настройки режима находятся в `game`. Для проверки логики и восстановления без запуска игры выполните обе команды ниже.
 
-Use your CS2 installation path and a new output directory. For local play, use `out` in place of `play`. The Hammer scene is in `source/maps`, the range logic in `source/scripts`, the menu and radar in `source/panorama`, and the match configuration in `game`. Run `node tests/range.mjs` to check scoring and profile changes offline.
+Use your CS2 installation path and a new output directory. For local play, use `out` in place of `play`. The Hammer scene is in `source/maps`, the range logic in `source/scripts`, the menu and radar in `source/panorama`, and the match configuration in `game`. Run both commands below for offline range and recovery checks.
+
+```powershell
+node tests/range.mjs
+node tests/settings.mjs
+```

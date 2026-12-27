@@ -2,6 +2,7 @@
 <Panel class="Bar Hidden" id="Bar" hittest="false"><Label class="BarTop" text="{s:line}"/><Label class="BarSub" text="{s:sub}"/></Panel>
 <Panel class="Menu Hidden" id="Menu">
 <Panel class="Head"><Label class="Brand" text="VSEM  /  PRAC"/><Label class="Title" text="SETUP"/><Button class="Lang" id="Lang"><Label text="{s:lang}"/></Button><Button class="Close" id="Close"><Label text="×"/></Button></Panel>
+<Panel id="Editor" class="Screen Hidden">
 <Panel class="Row"><Button class="Profile" id="A"><Label text="A"/></Button><Button class="Profile" id="B"><Label text="B"/></Button><Label class="Status" text="{s:slot}"/><Button class="Copy" id="Copy"><Label text="{s:copy}"/></Button></Panel>
 <Panel class="Row"><Button class="Tab" id="Cross"><Label text="{s:t0}"/></Button><Button class="Tab" id="Hands"><Label text="{s:t1}"/></Button><Button class="Tab" id="Radar"><Label text="{s:t2}"/></Button></Panel>
 <Panel class="Row"><Button class="Preset" id="P1"><Label text="{s:p0}"/></Button><Button class="Preset" id="P2"><Label text="{s:p1}"/></Button><Button class="Preset" id="P3"><Label text="{s:p2}"/></Button></Panel>
@@ -13,5 +14,51 @@
 <Panel id="R5" class="Control"><Label class="Field" text="{s:n5}"/><Button class="Step" id="L5"><Label text="−"/></Button><Label class="Value" text="{s:v5}"/><Button class="Step" id="H5"><Label text="+"/></Button></Panel>
 <Panel class="Row"><Label class="Gear" text="{s:gun}"/><Button class="Gun" id="AK"><Label text="AK-47"/></Button><Button class="Gun" id="M4"><Label text="M4A1-S"/></Button><Button class="Gun" id="USP"><Label text="USP-S"/></Button></Panel>
 <Panel class="Row"><Label class="Result" text="{s:result}"/></Panel>
+<Panel class="Row"><Label class="Result" text="{s:current}"/></Panel>
+<Panel class="Row"><Button class="Apply" id="Apply"><Label text="{s:apply}"/></Button><Button class="Restore" id="Restore"><Label text="{s:restore}"/></Button><Button class="Originals" id="Originals"><Label text="{s:backup}"/></Button></Panel>
 <Panel class="Row"><Button class="Run" id="Run"><Label text="{s:run}"/></Button><Button class="Free" id="Test"><Label text="{s:free}"/></Button></Panel>
-<Label class="Note" text="{s:notice}"/></Panel></Panel></root>
+<Panel class="Row"><Button class="Right" id="Keep"><Label text="{s:keep}"/></Button></Panel>
+</Panel>
+<Panel id="Review" class="Screen Hidden">
+<Label class="Heading" text="{s:heading}"/>
+<Label class="Summary" text="{s:summary}"/>
+<Label class="Legend" text="{s:columns}"/>
+<Panel class="Comparison"><Panel class="Values"><Label class="Key" text="{s:key0}"/><Label class="Diff" text="{s:diff0}"/></Panel><Button class="Pick" id="Pick0"><Label text="{s:pick0}"/></Button></Panel>
+<Panel class="Comparison"><Panel class="Values"><Label class="Key" text="{s:key1}"/><Label class="Diff" text="{s:diff1}"/></Panel><Button class="Pick" id="Pick1"><Label text="{s:pick1}"/></Button></Panel>
+<Panel class="Comparison"><Panel class="Values"><Label class="Key" text="{s:key2}"/><Label class="Diff" text="{s:diff2}"/></Panel><Button class="Pick" id="Pick2"><Label text="{s:pick2}"/></Button></Panel>
+<Panel class="Comparison"><Panel class="Values"><Label class="Key" text="{s:key3}"/><Label class="Diff" text="{s:diff3}"/></Panel><Button class="Pick" id="Pick3"><Label text="{s:pick3}"/></Button></Panel>
+<Panel class="Comparison"><Panel class="Values"><Label class="Key" text="{s:key4}"/><Label class="Diff" text="{s:diff4}"/></Panel><Button class="Pick" id="Pick4"><Label text="{s:pick4}"/></Button></Panel>
+<Panel class="Row"><Button class="Confirm" id="Confirm"><Label text="{s:confirm}"/></Button><Button class="Keep" id="ReviewKeep"><Label text="{s:keep}"/></Button><Button class="Undo" id="Undo"><Label text="{s:undo}"/></Button></Panel>
+</Panel>
+<Panel id="Manual" class="Screen Hidden">
+<Label class="Heading" text="{s:manualTitle}"/>
+<Label class="Raw" text="{s:raw0}"/>
+<Label class="Raw" text="{s:raw1}"/>
+<Label class="Raw" text="{s:raw2}"/>
+<Label class="Raw" text="{s:raw3}"/>
+<Label class="Raw" text="{s:raw4}"/>
+<Label class="Raw" text="{s:raw5}"/>
+<Label class="Raw" text="{s:raw6}"/>
+<Label class="Raw" text="{s:raw7}"/>
+<Label class="Raw" text="{s:raw8}"/>
+<Label class="Raw" text="{s:raw9}"/>
+</Panel>
+<Panel id="Details" class="Screen Hidden">
+<Label class="Note" text="{s:advice}"/>
+<Label class="Note" text="{s:warning}"/>
+<Panel class="Row"><Button class="Arrow" id="Prev"><Label text="‹"/></Button><Label class="Counter" text="{s:counter}"/><Button class="Arrow" id="Next"><Label text="›"/></Button><Button class="Right" id="Cancel"><Label text="{s:cancel}"/></Button></Panel>
+</Panel>
+<Panel id="Found" class="Screen Hidden">
+<Label class="Heading" text="{s:found}"/>
+<Panel class="Row"><Button class="Confirm" id="Compare"><Label text="{s:compare}"/></Button><Button class="Keep" id="FoundKeep"><Label text="{s:keep}"/></Button><Button class="Undo" id="Later"><Label text="{s:later}"/></Button></Panel>
+</Panel>
+<Panel id="KeepPrompt" class="Screen Hidden">
+<Label class="Question" text="{s:question}"/>
+<Panel class="Row"><Button class="Confirm" id="ConfirmKeep"><Label text="{s:yes}"/></Button><Button class="Right" id="CancelKeep"><Label text="{s:cancel}"/></Button></Panel>
+</Panel>
+<Panel id="Progress" class="Screen Hidden">
+<Label class="Heading" text="{s:progress}"/>
+</Panel>
+<Label class="Summary" text="{s:state}"/>
+<Label class="Note" text="{s:notice}"/>
+</Panel></Panel></root>
